@@ -7,3 +7,5 @@ feature - 기능 개발
 fix - 버그 fix
 
 refactor - 추가적인 기능 개발없이 기존 기능 개선
+
+docs - 문서 관련 작업
